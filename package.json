@@ -1,0 +1,12 @@
+{
+  "name": "demo-web-shop-automation-api",
+  "version": "1.0.0",
+  "description": "UI Automation (Playwright + POM) for Demo Web Shop and API Automation (Postman + Newman) for JSONPlaceholder Users",
+  "private": true,
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0"
+  }
+}
