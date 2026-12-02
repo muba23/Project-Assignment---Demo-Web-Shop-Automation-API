@@ -4,9 +4,25 @@
   "description": "UI Automation (Playwright + POM) for Demo Web Shop and API Automation (Postman + Newman) for JSONPlaceholder Users",
   "private": true,
   "scripts": {
-    "test": "npx playwright test"
+    "test:q1": "node scripts/run-with-reports.js ui tests/q1-invalid-login.spec.js",
+    "test:q2": "node scripts/run-with-reports.js ui tests/q2-register-add-to-cart.spec.js",
+    "test:q3": "node scripts/run-with-reports.js ui tests/q3-e2e-checkout.spec.js",
+    "test:ui": "node scripts/run-with-reports.js ui",
+    "test:api:get-all": "node scripts/run-with-reports.js api \"01 - Get All Users\"",
+    "test:api:get-one": "node scripts/run-with-reports.js api \"02 - Get Single User\"",
+    "test:api:put-user": "node scripts/run-with-reports.js api \"03 - Update User\"",
+    "test:api": "node scripts/run-with-reports.js api",
+    "test:all": "node scripts/run-with-reports.js all",
+    "report:allure:generate": "node scripts/run-with-reports.js allure-generate",
+    "report:allure:open": "node scripts/run-with-reports.js allure-open",
+    "report:playwright": "node scripts/run-with-reports.js playwright-report"
   },
   "devDependencies": {
-    "@playwright/test": "^1.50.0"
+    "@playwright/test": "^1.50.0",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.0.0",
+    "newman": "^6.2.3",
+    "newman-reporter-allure": "^3.15.0",
+    "newman-reporter-htmlextra": "^1.23.1"
   }
 }
