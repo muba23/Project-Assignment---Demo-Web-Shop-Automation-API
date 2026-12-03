@@ -34,7 +34,7 @@ class BasePage {
   }
 
   async openCategory(categoryName) {
-    await this.page.locator('.top-menu > li > a', { hasText: categoryName }).first().click();
+    await this.page.getByText(categoryName).first().click();
   }
 
   async searchProduct(keyword) {
@@ -50,4 +50,4 @@ class BasePage {
   }
 }
 
-module.exports = { BasePage };
+export { BasePage };
