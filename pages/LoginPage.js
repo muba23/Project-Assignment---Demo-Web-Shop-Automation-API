@@ -1,4 +1,4 @@
-const { BasePage } = require('./BasePage');
+import { BasePage } from './BasePage.js';
 
 class LoginPage extends BasePage {
   constructor(page) {
@@ -20,4 +20,4 @@ class LoginPage extends BasePage {
   }
 }
 
-module.exports = { LoginPage };
+export{ LoginPage };
